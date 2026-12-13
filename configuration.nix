@@ -74,6 +74,7 @@
     pulse.enable = true;
     # If you want to use JACK applications, uncomment this
     jack.enable = true;
+    wireplumber.enable = true;
 
     # use the example session manager (no others are packaged yet so this is enabled by default,
     # no need to redefine it in your config for now)
@@ -109,6 +110,7 @@
       firefox
       gammastep
       go
+      hyprlauncher
       chromium
       lynx
       neomutt
@@ -116,10 +118,11 @@
       nodejs
       onedrive
       php
-      php82Packages.composer
+      php84Packages.composer
       python3
       slack
       teams-for-linux
+      thunar
       typst
       udiskie
       urlscan
