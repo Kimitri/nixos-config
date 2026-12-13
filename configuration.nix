@@ -7,6 +7,7 @@
 {
   imports =
     [ # Include the results of the hardware scan.
+      <nixos-hardware/lenovo/thinkpad/e15>
       ./hardware-configuration.nix
       ./karhu-vpn.nix
     ];
